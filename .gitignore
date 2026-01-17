@@ -50,3 +50,5 @@ logger.py  # if it generates logs
 .DS_Store
 Thumbs.db
 
+game_events.jsonl
+
