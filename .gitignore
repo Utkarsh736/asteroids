@@ -23,22 +23,29 @@ share/python-wheels/
 *.egg
 MANIFEST
 
-# UV / Poetry
+# UV / virtual environments
 .uv/
 .venv/
 venv/
 env/
-uv.lock
 
-# Game files
+# Lockfile:
+# For an application, committing uv.lock is usually better for reproducibility.
+# Leave this line commented if you want to track it.
+# uv.lock
+
+# Game runtime logs
 game_state.jsonl
-*.pyc
-__pycache__/
-
-# Logs
+game_events.jsonl
 logs/
 *.log
-logger.py  # if it generates logs
+
+# Pygbag / web packaging artifacts
+**/web-cache/
+*-pygbag.*
+*.apk
+web/build/
+web/
 
 # IDE
 .vscode/
@@ -49,6 +56,3 @@ logger.py  # if it generates logs
 # OS
 .DS_Store
 Thumbs.db
-
-game_events.jsonl
-
